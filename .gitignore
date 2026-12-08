@@ -1,0 +1,15 @@
+node_modules/
+.cache/
+dist/
+bundle/
+release/
+*.jks
+*.p12
+*.keystore
+*.pass
+
+__pycache__/
+.env
+.env.*
+!.env.example
+.vercel/

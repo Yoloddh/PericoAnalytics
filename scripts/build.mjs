@@ -1,0 +1,10 @@
+import {build} from 'esbuild';
+import {mkdir,readFile,writeFile,cp,readdir,rm} from 'node:fs/promises';
+import path from 'node:path';
+const client='bundle/client';
+await rm('bundle',{recursive:true,force:true});
+await mkdir(client,{recursive:true});
+await build({entryPoints:['web/app.tsx'],outfile:client+'/app.js',bundle:true,minify:true,jsx:'automatic',target:'es2020',legalComments:'eof',define:{'process.env.NODE_ENV':'"production"'}});
+await cp('web/index.html',client+'/index.html');
+await cp('web/app.css',client+'/app.css');
+await cp('web/media',client+'/media',{recursive:true});

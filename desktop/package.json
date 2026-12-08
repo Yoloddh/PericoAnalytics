@@ -1,0 +1,7 @@
+{
+  "name": "perico-analytics",
+  "productName": "PericoAnalytics",
+  "version": "1.1.0",
+  "main": "main.cjs",
+  "description": "Estad\u00edsticas de temporada NBA"
+}
